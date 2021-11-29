@@ -1,4 +1,4 @@
-# Rituels : 
+# Rituels 
 
 ## Daily 
 - Tous les matins en visio sur https://meet.jit.si/lte de 9h30-35 puis discussions si nécessaire pour débloquer les points éventuels nécessaires
@@ -11,7 +11,7 @@
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
 
 
-#Tableaux de bords (projects) : 
+# Tableaux de bords (projects) 
 
 ## Sprint 
 
