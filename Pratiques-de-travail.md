@@ -4,9 +4,11 @@
 - Tous les matins en visio sur https://meet.jit.si/lte de 9h30-35 puis discussions si nécessaire pour débloquer les points éventuels nécessaires
 - En cas d'absence sur journée de travail. Envoyer un message sur le canal de l'équipe https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions _avec la mention #daily [date]_ pour passer les infos utiles à l'équipe
 
-## Sprint planning : En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
+## Sprint planning
+- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
 
-## Epépinage du prochain sprint : Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
+## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir
+- Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
 
 
 #Tableaux de bords (projects) : 
