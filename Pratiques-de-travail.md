@@ -7,7 +7,7 @@
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
 
-## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir
+## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
 
 
@@ -19,7 +19,30 @@
 - Normal : En sprint planning
 - Exceptionnel : En cours de sprint Hotfix de bugs bloquants uniquement et actions urgences d'opportunité (avec discussion préalable sur l'ajout ou non et les conséquences sur le sprint en cours et repriorisation)
 
-### Comment faire avancer les cartes de le Sprint backlog (retours de test, mise en production)?
+### Comment faire avancer les cartes de le Sprint backlog (retours de test, mise en production) ?
 - A faire : Tâches non commencées ajoutées au sprint
 - En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
 - En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
+
+
+# Pratiques de travail
+
+## Mattermost
+2 channels principaux : 
+https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions : à privilégier pour ce qui concerne l'assistance utilisateurs ?
+https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit : à privilégier pour ce qui concerne le développement, les fonctionnalités ?
+
+## Retours de tests
+- Les dev. mettent un message à l'équipe métier/PO sur https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit
+- Lorsque la carte est testée avec succès, elle est déplacée dans la colonne "A mettre en prod" par l'équipe métier/PO
+- Lorsque certaines fonctionnalités ne marchent pas, la description de la carte est modifiée (devant la précédente en ajoutant OLD à la fin de la nouvelle description - pour bien séparer les 2 OU en copiant-collant au préalable la précédente dans les commentaires) et l'équipe métier/PO bascule à nouveau la carte dans "En cours" 
+- Les dev. clôturent les cartes de "A mettre en prod" lors de la mise en production
+
+## Écriture d'une carte
+La Description comporte toujours ce qui est attendu des dév. 
+Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires 
+
+## Réunion
+- En principe, et si possible, une seule personne de chaque équipe (dév. et équipe métier/PO), si la participation des 2 équipes est nécessaire,  est présente à la réunion
+- Les notes de la réunion sont partagées à l'ensemble de l'équipe sur https://hackmd.io/?nav=overview 
+- Un relevé de décision est publié sur Mattermost (**quels channels ?**)
