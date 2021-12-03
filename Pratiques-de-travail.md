@@ -8,11 +8,22 @@
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
 _- en quoi ça consiste ?_
 
+## Sprint hors dév. planning
+_- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30_
+_- en quoi ça consiste ?_
+
 ## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
 
 ## Rétrospective
 _- En règle générale - Une fois par mois le lundi matin_
+
+## Séminaire
+- Tous les deux : à sanctuariser ?
+
+## Revue ADEME
+
+## Démo utilisateurs
 
 # Tableaux de bords (projects) 
 
@@ -22,10 +33,18 @@ _- En règle générale - Une fois par mois le lundi matin_
 - Normal : En sprint planning
 - Exceptionnel : En cours de sprint Hotfix de bugs bloquants uniquement et actions urgences d'opportunité (avec discussion préalable sur l'ajout ou non et les conséquences sur le sprint en cours et repriorisation)
 
-### Comment faire avancer les cartes de le Sprint backlog (retours de test, mise en production) ?
+### Comment faire avancer les cartes dans le Sprint backlog (retours de test, mise en production) ?
 - A faire : Tâches non commencées ajoutées au sprint
 - En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
 - En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
+- A mettre en prod' :
+- En prod' : 
+
+## Jardin
+
+### Comment sont déplacées les cartes ?
+
+## Story Maps
 
 
 # Pratiques de travail
