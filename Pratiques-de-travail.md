@@ -6,6 +6,7 @@
 
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
+_- en quoi ça consiste ?_
 
 ## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
