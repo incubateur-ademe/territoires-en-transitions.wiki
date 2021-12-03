@@ -10,6 +10,8 @@
 ## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
 
+## Rétrospective
+_- En règle générale - Une fois par mois le lundi matin_
 
 # Tableaux de bords (projects) 
 
