@@ -3,10 +3,11 @@
 ## Daily 
 - Tous les matins en visio sur https://meet.jit.si/lte de 9h30-35 puis discussions si nécessaire pour débloquer les points éventuels nécessaires
 - En cas d'absence sur journée de travail. Envoyer un message sur le canal de l'équipe https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions _avec la mention #daily [date]_ pour passer les infos utiles à l'équipe
+- Il s'agit de faire le point sur les tâches réalisées la veille, et celle prévue pour la journée
 
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
-- Il permet de définir ce qu'on va faire lors du sprint : hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail à réaliser
+- Il permet de définir ce qu'on va faire lors du sprint : objectifs à atteindre, hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail à réaliser
 - Les cartes ont été préalablement précisées et chiffrées suite à l'épépinage
 
 ## Sprint hors dév. planning
@@ -19,9 +20,11 @@ _- en quoi ça consiste ?_
 
 ## Rétrospective
 _- En règle générale - Une fois par mois le lundi matin_
+Il s'agit de revenir sur les tâches effectuées depuis la précédente rétro et de tirer les enseignements du (ou des) sprint(s) et d'étudier les axes d'amélioration du produit et des procédures
 
 ## Séminaire
 **- Tous les deux : à sanctuariser ?**
+Team building
 
 ## Revue ADEME
 
