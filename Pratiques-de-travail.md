@@ -6,7 +6,8 @@
 
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
-_- en quoi ça consiste ?_
+- Il permet de définir ce qu'on va faire lors du sprint : hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail à réaliser
+- Les cartes sont préalablement renseignées par l'équipe PO/métier et ont été précisés et chiffrés lors de l'épépinage
 
 ## Sprint hors dév. planning
 _- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30_
