@@ -12,12 +12,11 @@
 
 ## Sprint hors dév. planning
 - En règle générale - Tous les quinze jours lundi après midi de 15h30 à 17h (après le Sprint planning), avec l'équipe métier/PO
-- Il permet de définir ce que l'équipe métier/PO va faire lors du sprint : objectifs à atteindre, hiérarchisation et attribution des cartes
-
+- Il permet de définir ce que l'équipe métier/PO va faire lors du sprint : objectifs à atteindre, définition puis hiérarchisation et attribution des cartes
 
 ## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
-- Il permet aux dév. de prendre connaissance des cartes produites par l'équipe PO/métier, de demander à la préciser (si besoin) et de les chiffrer avant le Sprint planning  
+- Il permet aux dév. de prendre connaissance des cartes produites par l'équipe PO/métier dans Le Jardin, de demander à la préciser (si besoin) et de les chiffrer avant le Sprint planning  
 
 ## Rétrospective
 _- En règle générale - Une fois par mois le lundi matin_
