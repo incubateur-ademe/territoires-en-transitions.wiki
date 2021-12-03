@@ -45,7 +45,7 @@
 - En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
 - En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
 - A mettre en prod' : La fonctionnalité a été revue avec succès par l'équipe métier/PO
-- Terminé : Les cartes sont clôturées par les dév. lors de la mise en production et les cartes sont archivés par l'équipe métier (après la mise à jour du journal des modifications)
+- Terminé : Les cartes sont clôturées par les dév. lors de la mise en production, qui le signalent sur Mattermost (canal produit) puis les cartes sont archivés par l'équipe métier (après la mise à jour du journal des modifications)
 
 ### Ajout des cartes au sprint : 
 - Normal : En sprint planning
@@ -56,11 +56,12 @@
 - A faire : cartes en attente d'une étude approfondie (faisabilité, priorité) avant de passer éventuellement dans la colonne suivante
 - En cours (métier) : cartes à détailler par l'équipe métier/PO
 - En cours (design) : cartes à détailler par les designeurs
-_- Prêt à l'épépinage : cartes détaillées par l'équipe métier/PO et/ou les designeurs pour le prochain sprint_
-_- Épépinage prochain sprint : cartes à étudier lors de l'épépinage_
-_- Épépiné : cartes à embarquer lors du Sprint planning_
 
-### Comment sont déplacées les cartes ?
+_- Prêt à l'épépinage : cartes détaillées par l'équipe métier/PO et/ou les designeurs pour le prochain sprint_
+
+_- Épépinage prochain sprint : cartes à étudier lors de l'épépinage_
+
+_- Épépiné : cartes à embarquer lors du Sprint planning_
 
 ## Story Maps
 Il s'agit d'une vue globale des différents développements attendus pour les mois à venir.
@@ -70,30 +71,49 @@ Les cartes de la Story-Map sont déplacées dans Le Jardin pour être détaillé
 
 ## Mattermost
 2 canaux principaux dans la communauté Beta.Gouv : 
-https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions : _à privilégier pour ce qui concerne les informations principales, non spécifiquement liées au produit (dont daily) ?_
-https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit : _à privilégier pour ce qui concerne le développement, les fonctionnalités ?_
-**=> Valider l'utilisation mardi matin**
+* https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions : à privilégier pour ce qui concerne les informations principales, non spécifiquement liées au produit (dont daily, organisation séminaire, outils de travail)
+* https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit : à privilégier pour ce qui concerne le développement, les fonctionnalités, l'assistance utilisateurs
+
+**Valider l'utilisation mardi matin**
+
 2 canaux principaux dans TeT : 
-https://mattermost.incubateur.net/tet/channels/town-square : 
-https://mattermost.incubateur.net/tet/channels/assistance : à utiliser avec l'équipe externe (ADEME, Bureau d'Appui)
-**=> Voir pour supprimer l'un des 2 canaux ?**
+* https://mattermost.incubateur.net/tet/channels/town-square : 
+* https://mattermost.incubateur.net/tet/channels/assistance : à utiliser avec l'équipe externe (ADEME, Bureau d'Appui)
+
+**Voir pour supprimer l'un des 2 canaux ?**
+
 Autres canaux, fils de discussions : 
-**=> Définir l'usage mardi matin (pour le minimiser)**
+* Conversation en bilatéral ou en équipe (métier/PO)
+
+**Supprimer la conversation à 6 ?**
 
 ## Répartition du travail
-Nicolas
-Pénélope
-Émeline
-Florian
-Raphaëlle
+- Nicolas : Écriture des cartes, organisation de l'équipe, aide à l'assistance utilisateurs, organisation revue et démo, Clive Owen à l'ADEME
+- Pénélope : Coach de l'équipe, organisation des séminaires, aide à l'écriture des cartes...
+- Émeline : Assistance utilisateurs (suivi des boites mail aide et contact), interface avec les Bureaux d'appui, aide à l'écriture des cartes, aide à l'organisation des démo...
+- Florian : développement
+- Raphaëlle : développement
+- Margot : lien avec le beta, vision globale et échange avec ADEME-MTE-CEREMA...
+
+**A compléter ensemble**
 
 ## Écriture d'une carte
 La Description comporte toujours ce qui est attendu des dév. 
+
 Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires.
-_Où elle est placée en fonction de qui l'écrit et de son "urgence" et évolution de la carte (attribution, tag...) _
+
+Les cartes techniques sont écrites par les dév. dans le Sprint (**vrai ?**)
+
+La majorité des autres cartes sont initiées par l'équipe métier/PO dans : 
+- le Sprint (en cas de bug à résoudre rapidement), 
+- Le Jardin (en cas de bug à résoudre dans la quinzaine ou le mois OU de futures fonctionnalités à prévoir < 3 mois), 
+- la Story Map (pour les développements > 3 mois),
+- Hors dev. sprint pour l'assistance utilisateurs et les autres cartes.
+
+Les cartes sont attribuées à un membre de l'équipe qui est ensuite chargé de les déplacer (en respectant l'organisation décrite ci-dessus ou les opérations ci-dessous).
 
 ## Assistance utilisateurs
-_Demande d'info plus _
+_Demande d'info plus_
 _Création ou non d'une carte_
 _Si oui, où la placer_
 _En parler avec les dév si besoin_
@@ -108,4 +128,4 @@ _En parler avec les dév si besoin_
 ## Réunion
 - En principe, et si possible, une seule personne de chaque équipe (dév. et équipe métier/PO), si la participation des 2 équipes est nécessaire,  est présente à la réunion
 - Les notes de la réunion sont partagées à l'ensemble de l'équipe sur https://hackmd.io/?nav=overview 
-- Un relevé de décision est publié sur Mattermost (**quels channels ?**)
+- Un relevé de décision est publié sur Mattermost (canal Communauté >> territoires-en-transitions)
