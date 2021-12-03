@@ -6,13 +6,14 @@
 - Il s'agit de faire le point sur les tâches réalisées la veille, et celle prévue pour la journée
 
 ## Sprint planning
-- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
-- Il permet de définir ce qu'on va faire lors du sprint : objectifs à atteindre, hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail à réaliser
+- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30, avec l'ensemble de l'équipe
+- Il permet de définir ce que les dév. vont faire lors du sprint : objectifs à atteindre, hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail
 - Les cartes ont été préalablement précisées et chiffrées suite à l'épépinage
 
 ## Sprint hors dév. planning
-_- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30_
-_- en quoi ça consiste ?_
+- En règle générale - Tous les quinze jours lundi après midi de 15h30 à 17h (après le Sprint planning), avec l'équipe métier/PO
+- Il permet de définir ce que l'équipe métier/PO va faire lors du sprint : objectifs à atteindre, hiérarchisation et attribution des cartes
+
 
 ## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
