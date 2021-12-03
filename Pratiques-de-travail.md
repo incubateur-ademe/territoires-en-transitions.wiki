@@ -19,7 +19,7 @@ _- en quoi ça consiste ?_
 _- En règle générale - Une fois par mois le lundi matin_
 
 ## Séminaire
-- Tous les deux : à sanctuariser ?
+**- Tous les deux : à sanctuariser ?**
 
 ## Revue ADEME
 
@@ -45,24 +45,33 @@ _- En règle générale - Une fois par mois le lundi matin_
 ### Comment sont déplacées les cartes ?
 
 ## Story Maps
-
+Pré-jardin non détaillé par tâches précises
 
 # Pratiques de travail
 
 ## Mattermost
-2 channels principaux : 
-https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions : à privilégier pour ce qui concerne l'assistance utilisateurs ?
-https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit : à privilégier pour ce qui concerne le développement, les fonctionnalités ?
-
-## Retours de tests
-- Les dev. mettent un message à l'équipe métier/PO sur https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit
-- Lorsque la carte est testée avec succès, elle est déplacée dans la colonne "A mettre en prod" par l'équipe métier/PO
-- Lorsque certaines fonctionnalités ne marchent pas, la description de la carte est modifiée (devant la précédente en ajoutant OLD à la fin de la nouvelle description - pour bien séparer les 2 OU en copiant-collant au préalable la précédente dans les commentaires) et l'équipe métier/PO bascule à nouveau la carte dans "En cours" 
-- Les dev. clôturent les cartes de "A mettre en prod" lors de la mise en production
+2 canaux principaux dans la communauté Beta.Gouv : 
+https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions : _à privilégier pour ce qui concerne les informations principales, non spécifiquement liées au produit (dont daily) ?_
+https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit : _à privilégier pour ce qui concerne le développement, les fonctionnalités ?_
+**=> Valider l'utilisation mardi matin**
+2 canaux principaux dans TeT : 
+https://mattermost.incubateur.net/tet/channels/town-square : 
+https://mattermost.incubateur.net/tet/channels/assistance : à utiliser avec l'équipe externe (ADEME, Bureau d'Appui)
+**=> Voir pour supprimer l'un des 2 canaux ?**
+Autres canaux, fils de discussions : 
+**=> Définir l'usage mardi matin (pour le minimiser)**
 
 ## Écriture d'une carte
 La Description comporte toujours ce qui est attendu des dév. 
-Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires 
+Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires.
+_Où elle est placée en fonction de qui l'écrit et de son "urgence" et évolution de la carte (attribution, tag...) _
+
+## Retours de tests
+- Les dev. déplacent une carte dans la colonne "En revue"
+- Ils mettent un message à l'équipe métier/PO sur https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit
+- Lorsque la carte est testée avec succès, elle est déplacée dans la colonne "A mettre en prod" par l'équipe métier/PO
+- Lorsque certaines fonctionnalités ne marchent pas, la description de la carte est modifiée (devant la précédente en ajoutant OLD à la fin de la nouvelle description - pour bien séparer les 2 OU en copiant-collant au préalable la précédente dans les commentaires) et l'équipe métier/PO bascule à nouveau la carte dans "En cours" => **à discuter mardi**
+- Les dev. clôturent les cartes de "A mettre en prod" lors de la mise en production
 
 ## Réunion
 - En principe, et si possible, une seule personne de chaque équipe (dév. et équipe métier/PO), si la participation des 2 équipes est nécessaire,  est présente à la réunion
