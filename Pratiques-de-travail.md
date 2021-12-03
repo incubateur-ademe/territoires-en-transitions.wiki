@@ -73,6 +73,12 @@ La Description comporte toujours ce qui est attendu des dév.
 Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires.
 _Où elle est placée en fonction de qui l'écrit et de son "urgence" et évolution de la carte (attribution, tag...) _
 
+## Assistance utilisateurs
+_Demande d'info plus _
+_Création ou non d'une carte_
+_Si oui, où la placer_
+_En parler avec les dév si besoin_
+
 ## Retours de tests
 - Les dev. déplacent une carte dans la colonne "En revue"
 - Ils mettent un message à l'équipe métier/PO sur https://mattermost.incubateur.net/betagouv/channels/startup-labels-produit
