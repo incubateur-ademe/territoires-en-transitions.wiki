@@ -2,8 +2,12 @@
 
 ## Daily 
 - Tous les matins en visio sur https://meet.jit.si/lte de 9h30-35 puis discussions si nécessaire pour débloquer les points éventuels nécessaires
-- En cas d'absence sur journée de travail. Envoyer un message sur le canal de l'équipe https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions _avec la mention #daily [date]_ pour passer les infos utiles à l'équipe
+- En cas d'absence à la visio : envoyer un message sur le canal de l'équipe https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions _avec la mention #daily [date]_ pour passer les infos utiles à l'équipe
 - Il s'agit de faire le point sur les tâches réalisées la veille, et celle prévue pour la journée
+
+## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
+- Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
+- Il permet aux dév. de prendre connaissance des cartes produites par l'équipe PO/métier dans Le Jardin, de demander à la préciser (si besoin) et de les chiffrer avant le Sprint planning  
 
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30, avec l'ensemble de l'équipe
@@ -13,10 +17,6 @@
 ## Sprint hors dév. planning
 - En règle générale - Tous les quinze jours lundi après midi de 15h30 à 17h (après le Sprint planning), avec l'équipe métier/PO
 - Il permet de définir ce que l'équipe métier/PO va faire lors du sprint : objectifs à atteindre, définition puis hiérarchisation et attribution des cartes
-
-## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
-- Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
-- Il permet aux dév. de prendre connaissance des cartes produites par l'équipe PO/métier dans Le Jardin, de demander à la préciser (si besoin) et de les chiffrer avant le Sprint planning  
 
 ## Rétrospective
 - En règle générale - Une fois par mois le lundi matin
