@@ -15,7 +15,7 @@ _- en quoi ça consiste ?_
 
 ## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
-- Il permet de préciser les cartes (préalablement renseignées par l'équipe PO/métier) avant le Sprint planning  
+- Il permet de préciser les cartes (préalablement renseignées par l'équipe PO/métier) et de les chiffrer avant le Sprint planning  
 
 ## Rétrospective
 _- En règle générale - Une fois par mois le lundi matin_
