@@ -45,7 +45,7 @@
 - En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
 - En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
 - A mettre en prod' : La fonctionnalité a été revue avec succès par l'équipe métier/PO
-- Terminé : Les cartes sont clôturées par les dév. lors de la mise en production, qui le signalent sur Mattermost (canal produit) puis les cartes sont archivés par l'équipe métier (après la mise à jour du journal des modifications)
+- Terminé : Les cartes sont clôturées par les dév. lors de la mise en production, qui le signalent sur Mattermost (canal produit) puis les cartes sont archivés par l'équipe métier (après la mise à jour du journal des modifications : https://hackmd.io/@Territoires-en-transitions/S1YS8xEdK)
 
 ### Ajout des cartes au sprint : 
 - Normal : En sprint planning
