@@ -23,7 +23,7 @@
 - Il s'agit de revenir sur les tâches effectuées depuis la précédente rétro et de tirer les enseignements du (ou des) sprint(s) et d'étudier les axes d'amélioration du produit et des procédures
 
 ## Séminaire
-- Tous les deux mois ** à sanctuariser ?**
+- Tous les deux mois **à sanctuariser ?**
 **Quels objectifs ?**
 Team building
 
