@@ -7,14 +7,15 @@
 ## Sprint planning
 - En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30
 - Il permet de définir ce qu'on va faire lors du sprint : hiérarchisation des cartes, attribution aux dév. et partage de la vision du travail à réaliser
-- Les cartes sont préalablement renseignées par l'équipe PO/métier et ont été précisés et chiffrés lors de l'épépinage
+- Les cartes ont été préalablement précisées et chiffrées suite à l'épépinage
 
 ## Sprint hors dév. planning
 _- En règle générale - Tous les quinze jours lundi après midi de 14h00 à 15h30_
 _- en quoi ça consiste ?_
 
-## Epépinage (Discussion d'équipe sur les cartes du Sprint à venir)
+## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - Sur le même créneau que le sprint planning en alternance de quinzaine où le sprint n'a pas lieu
+- Il permet de préciser les cartes (préalablement renseignées par l'équipe PO/métier) avant le Sprint planning  
 
 ## Rétrospective
 _- En règle générale - Une fois par mois le lundi matin_
