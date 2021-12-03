@@ -61,6 +61,13 @@ https://mattermost.incubateur.net/tet/channels/assistance : à utiliser avec l'�
 Autres canaux, fils de discussions : 
 **=> Définir l'usage mardi matin (pour le minimiser)**
 
+## Répartition du travail
+Nicolas
+Pénélope
+Émeline
+Florian
+Raphaëlle
+
 ## Écriture d'une carte
 La Description comporte toujours ce qui est attendu des dév. 
 Les autres éléments (contexte, ancienne description, illustration) sont dans les commentaires.
