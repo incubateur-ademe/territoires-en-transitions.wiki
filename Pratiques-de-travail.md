@@ -30,9 +30,12 @@ Team building
 ## Revue ADEME
 - En règle générale - Tous les quinze jours lundi de 12h à 12h30 (avant le Sprint planning)
 - Il s'agit d'un temps d'échange organisé par l'équipe métier/PO pour les référents des programmes à l'ADEME et les bureaux d'Appui afin de présenter les actualités des 15 précédents jours et les tâches prévues pour les 15 jours suivants
-- Les notes sont prises sur : https://demo.hedgedoc.org/repwYfyeSmeJHlmxXlmsJQ#
+- La réunion a lieu sur https://meet.jit.si/territoires-en-transitions et les notes sont prises sur : https://demo.hedgedoc.org/repwYfyeSmeJHlmxXlmsJQ#
 
 ## Démo utilisateurs
+- En règle générale - Tous les quinze jours jeudi de 14h à 15h
+- Il s'agit d'un temps d'échange organisé par l'équipe métier/PO pour les utilisateurs du produit afin de présenter les actualités des 15 précédents jours et les tâches prévues pour les 15 jours suivants, puis d'échanger avec les utilisateurs pour résoudre leurs éventuels problèmes et pour exploiter leurs retours utilisateurs
+- La réunion a lieu sur le Zoom de l'ADEME et les notes sont prises sur : https://hackmd.io/@Territoires-en-transitions/B1W8QJpuF
 
 # Tableaux de bords (projects) 
 
