@@ -19,14 +19,17 @@
 - Il permet aux dév. de prendre connaissance des cartes produites par l'équipe PO/métier dans Le Jardin, de demander à la préciser (si besoin) et de les chiffrer avant le Sprint planning  
 
 ## Rétrospective
-_- En règle générale - Une fois par mois le lundi matin_
-Il s'agit de revenir sur les tâches effectuées depuis la précédente rétro et de tirer les enseignements du (ou des) sprint(s) et d'étudier les axes d'amélioration du produit et des procédures
+- En règle générale - Une fois par mois le lundi matin
+- Il s'agit de revenir sur les tâches effectuées depuis la précédente rétro et de tirer les enseignements du (ou des) sprint(s) et d'étudier les axes d'amélioration du produit et des procédures
 
 ## Séminaire
 **- Tous les deux : à sanctuariser ?**
 Team building
 
 ## Revue ADEME
+- En règle générale - Tous les quinze jours lundi de 12h à 12h30 (avant le Sprint planning)
+- Il s'agit d'un temps d'échange organisé par l'équipe métier/PO pour les référents des programmes à l'ADEME et les bureaux d'Appui afin de présenter les actualités des 15 précédents jours et les tâches prévues pour les 15 jours suivants
+- Les notes sont prises sur : https://demo.hedgedoc.org/repwYfyeSmeJHlmxXlmsJQ#
 
 ## Démo utilisateurs
 
