@@ -24,8 +24,8 @@
 
 ## Séminaire
 - Tous les deux mois **à sanctuariser ?**
-**Quels objectifs ?**
-Team building
+- Il s'agit de renforcer les liens entre les membres de l'équipe (Team Building) 
+**Quels autres objectifs ?**
 
 ## Revue ADEME
 - En règle générale - Tous les quinze jours lundi de 12h à 12h30 (avant le Sprint planning)
@@ -40,24 +40,31 @@ Team building
 # Tableaux de bords (projects) 
 
 ## Sprint 
+### Organisation
+- A faire : Tâches non commencées ajoutées au sprint
+- En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
+- En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
+- A mettre en prod' : La fonctionnalité a été revue avec succès par l'équipe métier/PO
+- Terminé : Les cartes sont clôturées par les dév. lors de la mise en production et les cartes sont archivés par l'équipe métier (après la mise à jour du journal des modifications)
 
 ### Ajout des cartes au sprint : 
 - Normal : En sprint planning
 - Exceptionnel : En cours de sprint Hotfix de bugs bloquants uniquement et actions urgences d'opportunité (avec discussion préalable sur l'ajout ou non et les conséquences sur le sprint en cours et repriorisation)
 
-### Comment faire avancer les cartes dans le Sprint backlog (retours de test, mise en production) ?
-- A faire : Tâches non commencées ajoutées au sprint
-- En cours : Les dev. sont dessus et ont commencer à travailler sur ces fonctionnalités
-- En revue (Test): La fonctionnalité est en sandbox ou prête pour être revue par l'équipe métier/PO
-- A mettre en prod' :
-- En prod' : 
-
 ## Jardin
+### Organisation
+- A faire : cartes en attente d'une étude approfondie (faisabilité, priorité) avant de passer éventuellement dans la colonne suivante
+- En cours (métier) : cartes à détailler par l'équipe métier/PO
+- En cours (design) : cartes à détailler par les designeurs
+_- Prêt à l'épépinage : cartes détaillées par l'équipe métier/PO et/ou les designeurs pour le prochain sprint_
+_- Épépinage prochain sprint : cartes à étudier lors de l'épépinage_
+_- Épépiné : cartes à embarquer lors du Sprint planning_
 
 ### Comment sont déplacées les cartes ?
 
 ## Story Maps
-Pré-jardin non détaillé par tâches précises
+Il s'agit d'une vue globale des différents développements attendus pour les mois à venir.
+Les cartes de la Story-Map sont déplacées dans Le Jardin pour être détaillées en tâches plus précises.
 
 # Pratiques de travail
 
