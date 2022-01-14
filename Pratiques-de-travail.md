@@ -2,10 +2,10 @@
 
 ## Daily 
 - Tous les matins en visio sur https://meet.jit.si/lte de 9h00-9h15 
-- Puis éventuels discussions pour résoudre les points bloquants si nécessaire de 9h15 à 9h30
+- Puis discussions pour résoudre les points bloquants si nécessaire de 9h15 à 9h30
 - En cas d'absence à la visio : envoyer un message sur le canal de l'équipe https://mattermost.incubateur.net/betagouv/channels/territoires-en-transitions _avec la mention #daily [date]_ pour passer les infos utiles à l'équipe
 - Il s'agit de faire le point sur les tâches réalisées la veille, et celle prévue pour la journée
-- Le lundi, sauf jour de rétro, partage de l'avancée des objectifs, **à faire court**
+- Le lundi, sauf jour de rétro, partage de l'avancée des objectifs et indicateurs de la SE, **à faire court**
 
 ## Épépinage (Discussion d'équipe sur les cartes du Sprint à venir)
 - En règle générale - En asynchrone suivi par une réunion tous les quinze jours lundi après midi de 14h00 à 15h00, avec une seule personne de chaque équipe (dév. et équipe métier/PO), en alternance avec le sprint planning 
