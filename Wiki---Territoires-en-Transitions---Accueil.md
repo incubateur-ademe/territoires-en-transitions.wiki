@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki de territoires-en-transitions!
+**Bienvenue sur le Wiki de territoires-en-transitions!**
 
 Ce Wiki a pour objectif de documenter nos pratiques de travail afin de faciliter et fluidifier la collaboration de l'équipe. 
 
